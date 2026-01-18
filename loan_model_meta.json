@@ -1,0 +1,49 @@
+{
+  "accuracy": 0.8842093565951772,
+  "balanced_accuracy": 0.8525292541791685,
+  "roc_auc": 0.9515250750107158,
+  "classes_": [
+    0,
+    1
+  ],
+  "approved_label": 1,
+  "best_threshold": 0.4591036975363142,
+  "best_threshold_objective": "max_f1(approved)",
+  "best_threshold_precision": 0.7156995051731894,
+  "best_threshold_recall": 0.7955,
+  "best_threshold_f1": 0.7534927776457243,
+  "features": [
+    "person_age",
+    "person_income",
+    "person_emp_exp",
+    "loan_amnt",
+    "cb_person_cred_hist_length",
+    "credit_score",
+    "loan_percent_income",
+    "person_gender",
+    "person_education",
+    "person_home_ownership",
+    "loan_intent",
+    "previous_loan_defaults_on_file"
+  ],
+  "numeric_columns": [
+    "person_age",
+    "person_income",
+    "person_emp_exp",
+    "loan_amnt",
+    "cb_person_cred_hist_length",
+    "credit_score",
+    "loan_percent_income"
+  ],
+  "categorical_columns": [
+    "person_gender",
+    "person_education",
+    "person_home_ownership",
+    "loan_intent",
+    "previous_loan_defaults_on_file"
+  ],
+  "train_size": 35994,
+  "test_size": 8999,
+  "class1_share": 0.22225679550152247,
+  "random_state": 42
+}
